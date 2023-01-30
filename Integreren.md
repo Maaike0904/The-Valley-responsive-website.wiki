@@ -1,1 +1,1 @@
-kj e
+Het comitten, pushen en publiceren van code heb ik gedaan met behulp van Github Pages.
