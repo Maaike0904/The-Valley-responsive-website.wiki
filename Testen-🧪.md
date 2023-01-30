@@ -1,1 +1,3 @@
-Het belangrijkste van dit project was het maken van een responsive website. Dit is daarom mijn prio geweest om te testen. Hiervoor heb ik gebruik gemaakt van de live server VScode extensie. Dit maakt het mogelijk om direct lokaal het resultaat te zien, maar ook op het lokale netwerk. Zo kon ik op mijn mobiel ook de website live testen tijdens het ontwikkelen. Super handig!
+Het belangrijkste van dit project was het maken van een responsive website. Dit heb ik daarom veel getest. Hiervoor heb ik gebruik gemaakt van de live server van de VS-code extensie. Hierdoor kan ik direct het resultaat zien van mijn code. Door een link aan te maken via Github Pages kan ik ook via bijvoorbeeld mijn telefoon of een iPad makkelijk de site bekijken.
+
+Ook heb ik code/design reviews gedaan met verschillende studenten. Hier heb ik feedback op ontvangen en hier een betere versie van gemaakt. Ik heb de meeste issues die de studenten hebben ingeschoten kunnen verwerken.
