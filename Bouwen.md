@@ -17,7 +17,7 @@ Bij de donkergrijze blokjes van de Facts and figures heb ik een animatie toegevo
 > <br>CSS code: https://github.com/Maaike0904/The-Valley-responsive-website/blob/main/mobile-first-demo/styles/style.css#L265-L294
 > <br>JS code: https://github.com/Maaike0904/The-Valley-responsive-website/blob/main/scripts/main.js#L1-L13
 
-## Carousel
+## Carousel 🎠 
 De basis voor de carousel heb ik opgezet ik HTML en gestyled in CSS. Javascript zorgt ervoor dat je door het klikken op de pijltjes door de foto's heen gaat.
 > HTML code: https://github.com/Maaike0904/The-Valley-responsive-website/blob/main/index.html#L123-L130
 > <br>CSS code: https://github.com/Maaike0904/The-Valley-responsive-website/blob/main/mobile-first-demo/styles/style.css#L356-L416
