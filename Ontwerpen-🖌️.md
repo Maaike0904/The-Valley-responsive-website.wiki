@@ -1,5 +1,6 @@
 ## Aangeleverd ontwerp (desktop) 💻 
-<img width="500" alt="Schermafbeelding 2023-01-30 om 17 51 04" src="https://user-images.githubusercontent.com/112861144/215541919-422dfed7-f870-4db2-b8a9-5deaa135e122.png">
+We hebben een dektop-versie van de website aangeleverd gekregen. Aan de hand hiervan heb ik dus een mobiele versie gemaakt.
+<br><img width="500" alt="Schermafbeelding 2023-01-30 om 17 51 04" src="https://user-images.githubusercontent.com/112861144/215541919-422dfed7-f870-4db2-b8a9-5deaa135e122.png">
 <img width="500" alt="Schermafbeelding 2023-01-30 om 17 51 23" src="https://user-images.githubusercontent.com/112861144/215541946-74c2ebd7-d5f6-424e-9af4-feabbee81777.png">
 <img width="500" alt="Schermafbeelding 2023-01-30 om 17 51 36" src="https://user-images.githubusercontent.com/112861144/215541960-8ed73da5-44b4-4c79-a7a4-ac2288ec56f6.png">
 <img width="500" alt="Schermafbeelding 2023-01-30 om 17 51 47" src="https://user-images.githubusercontent.com/112861144/215541980-1a9e8977-3401-4b91-b86d-aff5dec6ec1b.png">
