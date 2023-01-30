@@ -24,6 +24,6 @@ Ik heb in Figma een ontwerp gemaakt die ik dan na zou willen bouwen.
 
 ## Animatie schetsen 🦖 
 Voor het bedenken van een nieuwe animatie heb ik eerst 8 schetsen gemaakt, en mijn groepje door middel van turfen laten bepalen welke 2 zij het beste vonden. Deze 2 animaties heb ik daarna op papier verder uitgewerkt.
-![WhatsApp Image 2023-01-30 at 17 42 58 (1)](https://user-images.githubusercontent.com/112861144/215540200-e7031944-9715-4115-90d9-eb37fb5227b3.jpeg)
 ![WhatsApp Image 2023-01-30 at 17 42 57 (1)](https://user-images.githubusercontent.com/112861144/215540260-42400e23-6e02-436b-995d-ebe825dba73d.jpeg)
+![WhatsApp Image 2023-01-30 at 17 42 57](https://user-images.githubusercontent.com/112861144/215544717-c3a239f8-2746-4761-bebf-f8c9657a88d9.jpeg)
 
