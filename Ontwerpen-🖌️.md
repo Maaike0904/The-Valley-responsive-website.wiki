@@ -15,7 +15,7 @@ Ik heb eerst papierschetsen gemaakt voor de mobiele versie. Bij deze schets heb 
 
 ## Figma schets (mobiel)
 Ik heb in Figma een ontwerp gemaakt die ik dan na zou willen bouwen.
-<img width="152" alt="Schermafbeelding 2023-01-30 om 17 53 58" src="https://user-images.githubusercontent.com/112861144/215542516-c5b2b061-e02b-4128-ab7d-01793c7ea852.png">
+<br><img width="152" alt="Schermafbeelding 2023-01-30 om 17 53 58" src="https://user-images.githubusercontent.com/112861144/215542516-c5b2b061-e02b-4128-ab7d-01793c7ea852.png">
 <img width="157" alt="Schermafbeelding 2023-01-30 om 17 54 15" src="https://user-images.githubusercontent.com/112861144/215542534-1a706db8-9fa0-4ae1-a575-2e99ae4e54be.png">
 <img width="153" alt="Schermafbeelding 2023-01-30 om 17 54 26" src="https://user-images.githubusercontent.com/112861144/215542550-83880501-627a-4fba-878f-7c424f83373b.png">
 <img width="151" alt="Schermafbeelding 2023-01-30 om 17 54 36" src="https://user-images.githubusercontent.com/112861144/215542561-2e7a62fc-b308-4460-bff2-5a0777345ded.png">
